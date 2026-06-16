@@ -1,0 +1,307 @@
+{
+	"type": "record",
+	"name": "InboundOrderClosed",
+	"namespace": "com.adeo.supply.inboundOrder.inboundOrderHasBeenClosed.V2",
+	"doc": "https://adeo.collibra.com/asset/6ca37b48-33d5-4ef3-8d5f-cca27e6413e5",
+	"fields": [
+		{
+			"name": "longIdentifier",
+			"type": [
+				"null",
+				{
+					"type": "string",
+					"avro.java.string": "String"
+				}
+			],
+			"doc": "https://adeo.collibra.com/asset/07087efd-ff8b-4824-88ac-788238d445fc",
+			"default": null
+		},
+		{
+			"name": "inboundOrderNumber",
+			"type": [
+				"null",
+				{
+					"type": "string",
+					"avro.java.string": "String"
+				}
+			],
+			"doc": "https://adeo.collibra.com/asset/77520d06-f2d0-405d-8c0c-f8cd825276a1",
+			"default": null
+		},
+		{
+			"name": "status",
+			"type": {
+				"type": "enum",
+				"name": "InboundOrderStatus",
+				"namespace": "com.adeo.supply.inboundOrder.V2",
+				"doc": "https://adeo.collibra.com/term/bac8089f-cf7b-4c23-9412-0ee440ec2379",
+				"symbols": [
+					"REQUESTED",
+					"REJECTED",
+					"APPROVED",
+					"PARTIALLY_SHIPPED",
+					"SHIPPED",
+					"SHIPPED_BY_SUPPLIER",
+					"PARTIALLY_RECEIVED",
+					"RECEIVED",
+					"RECEIVED_ON_TRANSIT_LOCATION",
+					"SHIPPED_BY_TRANSIT_LOCATION",
+					"CANCELLED",
+					"CLOSED",
+					"NONE"
+				],
+				"default": "NONE"
+			}
+		},
+		{
+			"name": "closureDate",
+			"type": [
+				"null",
+				{
+					"type": "long",
+					"logicalType": "timestamp-millis"
+				}
+			],
+			"doc": "https://adeo.collibra.com/asset/8d6ffde4-81ec-41bc-a9ce-d8fcfb438b55 - epoch format",
+			"default": null
+		},
+		{
+			"name": "shippingLocation",
+			"type": {
+				"type": "record",
+				"name": "ShippingLocation",
+				"namespace": "com.adeo.rea.locations",
+				"doc": "https://adeo.collibra.com/asset/ebe505c8-f408-4291-accd-653f13b1ed1e",
+				"fields": [
+					{
+						"name": "businessUnitIdentifier",
+						"type": {
+							"type": "string",
+							"avro.java.string": "String"
+						},
+						"doc": "https://adeo.collibra.com/asset/767397bf-72ef-447f-98f9-0a8392b3e8a0"
+					},
+					{
+						"name": "shippingLocationIdentifier",
+						"type": {
+							"type": "string",
+							"avro.java.string": "String"
+						},
+						"doc": "https://adeo.collibra.com/asset/dcdb7954-21bf-4bbe-9170-13144c425ab8"
+					},
+					{
+						"name": "shippingLocationType",
+						"type": {
+							"type": "enum",
+							"name": "ShippingLocationType",
+							"symbols": [
+								"STORE",
+								"SELLER",
+								"SUPPLIER",
+								"WAREHOUSE",
+								"ADDRESS",
+								"PUDO",
+								"NONE"
+							],
+							"default": "NONE"
+						},
+						"doc": "https://adeo.collibra.com/asset/4c8e3f74-0485-4d17-b433-f649a8f60a71"
+					},
+					{
+						"name": "shippingLocationGLN",
+						"type": [
+							"null",
+							{
+								"type": "string",
+								"avro.java.string": "String"
+							}
+						],
+						"doc": "https://adeo.collibra.com/asset/d232aa2f-f54a-4b8a-ac95-3ab02caa51b3",
+						"default": null
+					}
+				]
+			}
+		},
+		{
+			"name": "transitLocation",
+			"type": [
+				"null",
+				{
+					"type": "record",
+					"name": "TransitLocation",
+					"namespace": "com.adeo.rea.locations",
+					"doc": "https://adeo.collibra.com/asset/e801c6f6-6847-4537-86d3-9bc04505ef6e",
+					"fields": [
+						{
+							"name": "businessUnitIdentifier",
+							"type": {
+								"type": "string",
+								"avro.java.string": "String"
+							},
+							"doc": "https://adeo.collibra.com/asset/767397bf-72ef-447f-98f9-0a8392b3e8a0"
+						},
+						{
+							"name": "transitLocationIdentifier",
+							"type": {
+								"type": "string",
+								"avro.java.string": "String"
+							},
+							"doc": "https://adeo.collibra.com/asset/5619003d-77ef-419d-ad62-1fa83237d9e0"
+						},
+						{
+							"name": "transitLocationType",
+							"type": {
+								"type": "enum",
+								"name": "TransitLocationType",
+								"symbols": [
+									"STORE",
+									"SELLER",
+									"SUPPLIER",
+									"WAREHOUSE",
+									"ADDRESS",
+									"PUDO",
+									"NONE"
+								],
+								"default": "NONE"
+							},
+							"doc": "https://adeo.collibra.com/asset/d95c93c4-ce53-4936-bcc1-308dc316587a"
+						},
+						{
+							"name": "transitLocationGLN",
+							"type": [
+								"null",
+								{
+									"type": "string",
+									"avro.java.string": "String"
+								}
+							],
+							"doc": "https://adeo.collibra.com/asset/2e7d877e-e091-4ad6-ba41-6ec443f90cc6",
+							"default": null
+						}
+					]
+				}
+			],
+			"default": null
+		},
+		{
+			"name": "deliveryLocation",
+			"type": {
+				"type": "record",
+				"name": "DeliveryLocation",
+				"namespace": "com.adeo.rea.locations",
+				"doc": "https://adeo.collibra.com/asset/e9581cb4-19c1-4f5f-908d-9179960ce7a2",
+				"fields": [
+					{
+						"name": "businessUnitIdentifier",
+						"type": {
+							"type": "string",
+							"avro.java.string": "String"
+						},
+						"doc": "https://adeo.collibra.com/asset/767397bf-72ef-447f-98f9-0a8392b3e8a0"
+					},
+					{
+						"name": "deliveryLocationIdentifier",
+						"type": {
+							"type": "string",
+							"avro.java.string": "String"
+						},
+						"doc": "https://adeo.collibra.com/asset/44232952-b85f-49a8-8b4e-4d0a2dc179b6"
+					},
+					{
+						"name": "deliveryLocationType",
+						"type": {
+							"type": "enum",
+							"name": "DeliveryLocationType",
+							"symbols": [
+								"STORE",
+								"SELLER",
+								"SUPPLIER",
+								"WAREHOUSE",
+								"ADDRESS",
+								"PUDO",
+								"NONE"
+							],
+							"default": "NONE"
+						},
+						"doc": "https://adeo.collibra.com/asset/3733b38e-cd72-43b0-934d-8048f3b0946c"
+					},
+					{
+						"name": "deliveryLocationGLN",
+						"type": [
+							"null",
+							{
+								"type": "string",
+								"avro.java.string": "String"
+							}
+						],
+						"doc": "https://adeo.collibra.com/asset/9497955d-9d13-45c4-9123-d01ab0eddcc4",
+						"default": null
+					}
+				]
+			}
+		},
+		{
+			"name": "invoicingLocation",
+			"type": {
+				"type": "record",
+				"name": "InvoicingLocation",
+				"namespace": "com.adeo.rea.locations",
+				"doc": "https://adeo.collibra.com/asset/9275527b-1523-48cd-a6bc-173fe096724a",
+				"fields": [
+					{
+						"name": "businessUnitIdentifier",
+						"type": {
+							"type": "string",
+							"avro.java.string": "String"
+						},
+						"doc": "https://adeo.collibra.com/asset/767397bf-72ef-447f-98f9-0a8392b3e8a0"
+					},
+					{
+						"name": "invoicingLocationIdentifier",
+						"type": {
+							"type": "string",
+							"avro.java.string": "String"
+						},
+						"doc": "https://adeo.collibra.com/asset/858d8fb4-8660-41dc-aad8-e1522d8837e7"
+					},
+					{
+						"name": "invoicingLocationType",
+						"type": {
+							"type": "enum",
+							"name": "InvoicingLocationType",
+							"symbols": [
+								"STORE",
+								"WAREHOUSE",
+								"NONE"
+							],
+							"default": "NONE"
+						},
+						"doc": "https://adeo.collibra.com/asset/359426e7-4a2d-4c3f-aeee-f83f6aeab565"
+					}
+				]
+			}
+		},
+		{
+			"name": "source",
+			"type": [
+				"null",
+				{
+					"type": "enum",
+					"name": "InboundOrderSource",
+					"namespace": "com.adeo.supply.inboundOrder.V2",
+					"doc": "https://adeo.collibra.com/asset/600a7e0b-47dc-4838-9d71-9c3ae444f6b2",
+					"symbols": [
+						"REPLENISHMENT",
+						"MANUAL",
+						"CUSTOMER_ORDER",
+						"VMI",
+						"_2P",
+						"NONE"
+					],
+					"default": "NONE"
+				}
+			],
+			"default": null
+		}
+	]
+}

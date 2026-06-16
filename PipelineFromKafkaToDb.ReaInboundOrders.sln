@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33110.190
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Elementy rozwiązania", "Elementy rozwiązania", "{6EB311DC-2451-4AB0-8836-30594A364347}"
+	ProjectSection(SolutionItems) = preProject
+		EntityFramework migration commands.txt = EntityFramework migration commands.txt
+		Generating_classes_from_AVRO.txt = Generating_classes_from_AVRO.txt
+		Test-NetConnection.txt = Test-NetConnection.txt
+		WindowsService_deployment_and_management.txt = WindowsService_deployment_and_management.txt
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PipelineFromKafkaToDb.ReaInboundOrders", "PipelineFromKafkaToDb.ReaInboundOrders\PipelineFromKafkaToDb.ReaInboundOrders.csproj", "{0BEAA88D-228C-0DA1-2359-2B83A221C8D7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0BEAA88D-228C-0DA1-2359-2B83A221C8D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0BEAA88D-228C-0DA1-2359-2B83A221C8D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0BEAA88D-228C-0DA1-2359-2B83A221C8D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0BEAA88D-228C-0DA1-2359-2B83A221C8D7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {04A9AEC5-DA29-4DF1-9D6E-1B71646C209E}
+	EndGlobalSection
+EndGlobal

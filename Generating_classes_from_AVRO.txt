@@ -1,0 +1,12 @@
+dotnet tool install --global Apache.Avro.Tools
+avrogen.exe -s schema_adeo-uat1-europe-west1-EVENT-ASSORTMENT-LM-PL-P1-C2-REGULAR-ASSORTMENT-BY-CLUSTER-DRAFTED-V1-key_v1.avsc .
+avrogen.exe -s schema_adeo-uat1-europe-west1-EVENT-ASSORTMENT-LM-PL-P1-C2-REGULAR-ASSORTMENT-BY-CLUSTER-DRAFTED-V1-value_v1.avsc .
+
+-------------------------
+
+https://engineering.chrobinson.com/dotnet-avro/guides/cli-generate/
+
+dotnet tool install Chr.Avro.Cli --global
+
+dotnet avro generate --id 105586 --registry-url https://schema-registry.adeo-staging-europe-west1.streaming.data.adeo.cloud --registry-config schema.registry.basic.auth.user.info=<user>:<password>
+dotnet avro generate --id 105587 --registry-url https://schema-registry.adeo-staging-europe-west1.streaming.data.adeo.cloud --registry-config schema.registry.basic.auth.user.info=<user>:<password>

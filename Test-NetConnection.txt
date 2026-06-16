@@ -1,0 +1,5 @@
+Polecenie PowerShell do sprawdzenia po³¹czenia z serwerem Kafki
+(w razie wyst¹pienia "Value deserialization error" mog¹cego byæ nastêpstwem niemo¿noœci nawi¹zania tego po³¹czenia przez konsumera Kafki):
+
+# Prod
+Test-NetConnection -Port 9092 pkc-4nkpk.europe-west1.gcp.confluent.cloud

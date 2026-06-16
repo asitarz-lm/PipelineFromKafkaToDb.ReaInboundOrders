@@ -1,0 +1,20 @@
+//launchSettings.json only applies when running the app with `dotnet run` or inside Visual Studio Debug mode.
+//The EF Core CLI (`dotnet ef`) does not use launchSettings.json.
+//By default, EF assumes Development if DOTNET_ENVIRONMENT is not explicitly set in THE SAME Package Manager Console session. To do this, run the command:
+//in Visual Studio console: `$env:DOTNET_ENVIRONMENT="UAT1"` or
+//in CLI:                   `set DOTNET_ENVIRONMENT=UAT1`
+{
+  "profiles": {
+    "PipelineFromKafkaToDb.ReaInboundOrders": {
+      "commandName": "Project",
+      "environmentVariables": {
+        //"DOTNET_ENVIRONMENT": "Production"
+        "DOTNET_ENVIRONMENT": "UAT1"
+      },
+      "dotnetRunMessages": true
+    },
+    "Docker": {
+      "commandName": "Docker"
+    }
+  }
+}

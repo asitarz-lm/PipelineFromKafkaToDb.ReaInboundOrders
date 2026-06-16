@@ -1,0 +1,28 @@
+Visual Studio console:
+	$env:DOTNET_ENVIRONMENT="Production"
+	$env:DOTNET_ENVIRONMENT="UAT1"
+	Add-Migration initialMigration -Context StreamsDbContext -verbose
+	Update-Database -Context StreamsDbContext -verbose
+
+CLI (cmd):
+	set DOTNET_ENVIRONMENT=Production
+	set DOTNET_ENVIRONMENT=UAT1
+	echo %DOTNET_ENVIRONMENT%
+	dotnet ef migrations add initialMigration -c StreamsDbContext --verbose
+
+CLI (PowerShell):
+	$env:ASPNETCORE_ENVIRONMENT="Production""
+	$env:ASPNETCORE_ENVIRONMENT="UAT1"
+	$env:ASPNETCORE_ENVIRONMENT
+	dotnet ef migrations add initialMigration -c StreamsDbContext --verbose
+
+Zestawienie podstawowych komend		
+		
++-----------------------------+-----------------------------------------+-----------------------------------------+
+| Operacja                    | Visual Studio (Package Manager Console) | Zwyk³y PowerShell / Terminal (.NET CLI) |
++-----------------------------+-----------------------------------------+-----------------------------------------+
+| Tworzenie migracji          | Add-Migration NazwaMigracji             | dotnet ef migrations add NazwaMigracji  |
+| Aktualizacja bazy           | Update-Database                         | dotnet ef database update               |
+| Usuwanie ostatniej migracji | Remove-Migration                        | dotnet ef migrations remove             |
+| Generowanie skryptu SQL     | Script-Migration                        | dotnet ef migrations script             |
++-----------------------------+-----------------------------------------+-----------------------------------------+

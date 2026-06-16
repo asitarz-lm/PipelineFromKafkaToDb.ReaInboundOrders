@@ -1,0 +1,8 @@
+﻿adeo-prod-europe-west1-EVENT-REA-LM-PL-P1-C2-INBOUND-ORDER-V2-com.adeo.supply.inboundOrder.inboundOrderHasBeenApproved.V2.InboundOrderApproved.avsc
+adeo-prod-europe-west1-EVENT-REA-LM-PL-P1-C2-INBOUND-ORDER-V2-com.adeo.supply.inboundOrder.inboundOrderHasBeenCancelled.V2.InboundOrderCancelled.avsc
+adeo-prod-europe-west1-EVENT-REA-LM-PL-P1-C2-INBOUND-ORDER-V2-com.adeo.supply.inboundOrder.inboundOrderHasBeenClosed.V2.InboundOrderClosed.avsc
+adeo-prod-europe-west1-EVENT-REA-LM-PL-P1-C2-INBOUND-ORDER-V2-com.adeo.supply.inboundOrder.inboundOrderHasBeenReceived.V2.InboundOrderReceived.avsc
+adeo-prod-europe-west1-EVENT-REA-LM-PL-P1-C2-INBOUND-ORDER-V2-com.adeo.supply.inboundOrder.inboundOrderHasBeenUpdatedWithAmendedPurchaseOrder.V2.InboundOrderUpdatedWithAmendedPurchaseOrder.avsc
+adeo-prod-europe-west1-EVENT-REA-LM-PL-P1-C2-INBOUND-ORDER-V2-com.adeo.supply.inboundOrder.inboundOrderHasBeenUpdatedWithGoodsReceiving.V2.InboundOrderUpdatedWithGoodsReceiving.avsc
+adeo-prod-europe-west1-EVENT-REA-LM-PL-P1-C2-INBOUND-ORDER-V2-com.adeo.supply.inboundOrder.inboundOrderHasBeenUpdatedWithShipmentLoading.V2.InboundOrderUpdatedWithShipmentLoading.avsc
+adeo-prod-europe-west1-EVENT-REA-LM-PL-P1-C2-INBOUND-ORDER-V2-com.adeo.supply.inboundOrder.inboundOrderHasBeenUpdatedWithStockReservation.V2.InboundOrderUpdatedWithStockReservation.avsc

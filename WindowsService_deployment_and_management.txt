@@ -1,0 +1,30 @@
+// https://learn.microsoft.com/en-us/dotnet/core/extensions/windows-service?pivots=dotnet-6-0
+I. W pliku projektu w sekcji <PropertyGroup>
+1) <TargetFramework> zaktualizowaæ na:
+"<TargetFramework>net8.0-windows8.0</TargetFramework>"
+2) Dodaæ:
+"
+    <!--Creates a console application.-->
+    <OutputType>exe</OutputType>
+
+    <!--Enables single-file publishing.-->
+    <PublishSingleFile Condition="'$(Configuration)' == 'Release'">true</PublishSingleFile>
+
+    <!--Specifies the RID of win-x64.-->
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+
+    <!--Specifies the target platform CPU of 64-bit.-->
+    <PlatformTarget>x64</PlatformTarget>
+"
+II. W "Profile settings" publikacji ustawiæ Deployment mode na "Self-contained" oraz zaznaczyæ:
+1) "Produce single file" na true
+2) "Enable ReadyToRun compilation" na true
+
+----------------------------------------------------------------------------------------------
+
+// https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/sc-create
+sc.exe  create  PipelineFromKafkaToDb.ReaInboundOrders  binpath= D:\KafkaPipelines\ToDBs\ReaInboundOrders\PipelineFromKafkaToDb.ReaInboundOrders.exe  start= auto
+sc.exe  delete  PipelineFromKafkaToDb.ReaInboundOrders
+
+// https://learn.microsoft.com/en-us/dotnet/framework/windows-services/how-to-install-and-uninstall-services
+// https://learn.microsoft.com/en-us/dotnet/framework/windows-services/walkthrough-creating-a-windows-service-application-in-the-component-designer
